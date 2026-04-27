@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-ethtool:python3-ethtool:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "asciidoc",
+      "docbook-xml",
+      "gcc",
+      "libnl-devel",
+      "python3-defusedxml",
+      "python3-devel",
+      "python3-setuptools",
+      "xmlto"
+    ],
+    "Requires": [
+      "ethtool",
+      "libnl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/ethtool@0.15",
+    "purl_rpm": "pkg:rpm/python3-ethtool@0.15-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "ethtool",
+      "version": "0.15"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "264a90ed77a407b6d1e0dae1b4a3f7f60e76019a2d5b7af327e917284e1f0a63",
+  "metadata_format": 2,
+  "package_dir": "python3-ethtool",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-ethtool.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "ethtool-0.15.tar.gz",
+        "gost12": "74e8939770a01fb9edd9ab63b461e88214ac957408dd571da906203bd38a63f3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "ethtool-0.15.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/d2/59/2137996ee2da077e9369ac323830938bfc14083049081d89fdd7f3cf20a5/ethtool-0.15.tar.gz",
+        "sha256": "567260ea5805063bbcff71dabd6fb820f89bc84f720e9ebe315c7eef1449d908",
+        "size": 44894,
+        "token": "https://files.pythonhosted.org/packages/d2/59/2137996ee2da077e9369ac323830938bfc14083049081d89fdd7f3cf20a5/ethtool-0.15.tar.gz",
+        "wanted": "ethtool-0.15.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.15-1",
+    "gost12": "6172bfaf881ff5aba230834fb964eba2115f9cb988714b42a8810f74595c5a29",
+    "license": "GPL-2.0-only",
+    "name_tag": "python3-ethtool",
+    "preprocessed_sha256": "2137dd908c71244ddd2bb587ace1946a0e0e0d7d2922f379b47fafbcfdfcbba4",
+    "release": "1",
+    "sha256": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4",
+    "summary": "A utility for managing network interfaces at the Linux kernel level",
+    "url": "https://pypi.org/project/ethtool/",
+    "version": "0.15"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-ethtool",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.15-1",
+        "old": "0.15-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-ethtool",
+        "old": "python3-ethtool"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.15",
+        "old": "0.15"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "ethtool-0.15.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4",
+      "exists_in_core": true,
+      "new_sha256": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4",
+      "old_lock_sha256": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4"
+    },
+    "spec_file": "python3-ethtool.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-ethtool",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/ethtool/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "python3-ethtool",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-ethtool"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "264a90ed77a407b6d1e0dae1b4a3f7f60e76019a2d5b7af327e917284e1f0a63"
+        }
+      ],
+      "purl": "pkg:rpm/python3-ethtool@0.15-1",
+      "type": "library",
+      "version": "0.15-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "567260ea5805063bbcff71dabd6fb820f89bc84f720e9ebe315c7eef1449d908"
+        }
+      ],
+      "name": "ethtool-0.15.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/d2/59/2137996ee2da077e9369ac323830938bfc14083049081d89fdd7f3cf20a5/ethtool-0.15.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "ethtool-0.15.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "ethtool",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-ethtool"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-ethtool"
+        }
+      ],
+      "purl": "pkg:pypi/ethtool@0.15",
+      "type": "library",
+      "version": "0.15"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/ethtool/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "python3-ethtool",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-ethtool"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "264a90ed77a407b6d1e0dae1b4a3f7f60e76019a2d5b7af327e917284e1f0a63"
+        }
+      ],
+      "purl": "pkg:rpm/python3-ethtool@0.15-1",
+      "type": "library",
+      "version": "0.15-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

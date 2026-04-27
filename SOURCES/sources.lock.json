@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "ethtool-0.15.tar.gz",
+      "gost12": "74e8939770a01fb9edd9ab63b461e88214ac957408dd571da906203bd38a63f3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "ethtool-0.15.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/d2/59/2137996ee2da077e9369ac323830938bfc14083049081d89fdd7f3cf20a5/ethtool-0.15.tar.gz",
+      "sha256": "567260ea5805063bbcff71dabd6fb820f89bc84f720e9ebe315c7eef1449d908",
+      "size": 44894,
+      "token": "https://files.pythonhosted.org/packages/d2/59/2137996ee2da077e9369ac323830938bfc14083049081d89fdd7f3cf20a5/ethtool-0.15.tar.gz",
+      "wanted": "ethtool-0.15.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-ethtool",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.15-1",
+    "name": "python3-ethtool",
+    "release": "1",
+    "version": "0.15"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-ethtool.spec",
+    "gost12": "6172bfaf881ff5aba230834fb964eba2115f9cb988714b42a8810f74595c5a29",
+    "preprocessed_sha256": "2137dd908c71244ddd2bb587ace1946a0e0e0d7d2922f379b47fafbcfdfcbba4",
+    "sha256": "5719df2b16f169251acdcdb4360a10a88d0b31915733d92442f4b6fa658574d4"
+  }
+}
